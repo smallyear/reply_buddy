@@ -1,5 +1,9 @@
 ---
 name: reply-buddy
+display_name: 接话
+display_name_en: Reply Buddy
+description_zh: 帮不擅长聊天的人回消息——先判断对方想要什么，再给 2-3 个策略不同的回复，挑一个直接发出去。覆盖私人聊天、工作沟通和群聊。
+description_en: For people who freeze when it is time to reply. Reads what the other person actually wants, then offers 2-3 replies built on genuinely different strategies, ready to send. Covers personal chats, work messages and group chats.
 version: 1.0.0
 description: 帮不擅长聊天的人处理文字消息——微信、短信、群聊私聊、简短邮件、工作沟通。先判断对方想要什么，再给 2-3 个不同策略的回复版本，支持挑选、拼接、微调。只要用户提到“怎么回”“不知道怎么说”“帮我回一下”“这样发合适吗”“这句话什么意思”“对方是不是生气了”“不会聊天”“情商低”，或贴出聊天记录、截图想回复对方，即使没明说“帮我写回复”，也务必使用。适用于家人、朋友、同事、上级、客户、暧昧对象。不适用于长篇正式文书、营销文案、公开发帖。
 ---
