@@ -26,7 +26,7 @@ git clone <repo> ~/.agents/skills/reply-buddy
 git clone <repo> .agents/skills/reply-buddy
 ```
 
-Pi 会递归扫描含 `SKILL.md` 的目录；也可以用 `/skill:reply-buddy` 强制调用。
+任何支持 Agent Skills 的客户端都会自动发现含 `SKILL.md` 的目录；多数客户端也支持用 `/skill:reply-buddy` 显式调用。不依赖特定工具，也不需要脚本或联网。
 
 ## 结构
 
