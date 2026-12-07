@@ -32,9 +32,13 @@ git clone <repo> .agents/skills/reply-buddy
 ## 结构
 
 ```
-SKILL.md               # 主指令，无脚本依赖
-references/reframes.md # 换角度样句库：机制、适用场景、反例
+SKILL.md                  # 主指令：分档、判断、出版本、多轮、底线
+references/scenarios.md   # 工作消息、群聊、关系分寸
+references/examples.md    # 正例与反例，含四轮对话
+references/reframes.md    # 换角度样句库：机制、适用场景、翻车方式
 ```
+
+主文件只放每次都要用到的规则；场景细节、示例和样句库分开存放，按需读取。
 
 ## 边界
 
